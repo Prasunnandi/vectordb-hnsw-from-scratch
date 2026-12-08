@@ -1,0 +1,34 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+*.lib
+*.pdb
+
+# Index & temporary storage files
+*.vdb
+*.bin
+*.tmp
+data/*.vdb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env

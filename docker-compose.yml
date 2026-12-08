@@ -1,0 +1,18 @@
+services:
+  vectordb-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vectordb-hnsw-pq8
+    ports:
+      - "8080:8080"
+    environment:
+      VECTORDB_BIN: /app/build/vectordb_cli
+      VECTORDB_CORPUS: /app/data/corpus_embeddings.csv
+      VECTORDB_INDEX: /var/lib/vectordb/corpus.vdb
+    volumes:
+      - vectordb_data:/var/lib/vectordb
+    restart: unless-stopped
+
+volumes:
+  vectordb_data:
